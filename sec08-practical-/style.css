@@ -1,0 +1,16 @@
+body{
+    background-color: darkseagreen;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+h1{
+    color: brown;
+    text-align: center;
+}
+button{
+    color: white;
+    border-radius: 20px;
+}
+
+button:hover{
+    background-color:black ;
+}
